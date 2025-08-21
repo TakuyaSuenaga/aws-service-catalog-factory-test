@@ -1,0 +1,15 @@
+dist
+.idea
+*.iml
+.venv
+__pycache__
+.coverage
+.pytest_cache
+.envrc
+output
+results
+ignored
+e2e.sh
+reports
+coverage.xml
+htmlcov
